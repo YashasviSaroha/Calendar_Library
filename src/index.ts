@@ -36,3 +36,5 @@ export type {
   SingleSelectionState,
 } from "./selection";
 export { createSelection } from "./selection";
+export type { DayEventLayout, DayEvents, EventOverlap } from "./events";
+export { detectOverlaps, getEventsForDay, groupEventsByDay, layoutDayEvents, sortEvents } from "./events";
