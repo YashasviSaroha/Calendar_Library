@@ -16,3 +16,13 @@ export {
 } from "./shared/date-utils";
 export type { DayCell, GridOptions, WeekOptions } from "./grid";
 export { getDayCells, getMonthGrid, getWeekDays, getYearMonths } from "./grid";
+export {
+  goToDate,
+  goToToday,
+  nextMonth,
+  nextWeek,
+  nextYear,
+  prevMonth,
+  prevWeek,
+  prevYear,
+} from "./navigation";
