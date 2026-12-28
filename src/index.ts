@@ -38,3 +38,5 @@ export type {
 export { createSelection } from "./selection";
 export type { DayEventLayout, DayEvents, EventOverlap } from "./events";
 export { detectOverlaps, getEventsForDay, groupEventsByDay, layoutDayEvents, sortEvents } from "./events";
+export type { RecurrenceFrequency, RecurrenceRule } from "./recurrence";
+export { expandRecurrence } from "./recurrence";
