@@ -51,9 +51,12 @@
   },
   "files": ["dist"],
   "scripts": {
-    "build": "tsup",
+    "build": "tsup && node ./scripts/preserve-use-client.mjs",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=18"
   },
   "devDependencies": {
     "tsup": "^8.5.0",
