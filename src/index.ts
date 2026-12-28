@@ -26,3 +26,13 @@ export {
   prevWeek,
   prevYear,
 } from "./navigation";
+export type {
+  MultiSelectionState,
+  RangeSelectionState,
+  Selection,
+  SelectionMode,
+  SelectionOptions,
+  SelectionState,
+  SingleSelectionState,
+} from "./selection";
+export { createSelection } from "./selection";
